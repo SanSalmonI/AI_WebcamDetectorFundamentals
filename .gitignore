@@ -1,0 +1,48 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Build / packaging ----
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# ---- Test / typecheck / lint caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- IDEs ----
+.vscode/
+.idea/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Caches ----
+.cache/
+*.log
+
+# ---- Datasets (too big for git) ----
+data/
+!data/.gitkeep
+
+# ---- Models ----
+# Keep baseline model + classes in the repo (so classmates can run webcam without training)
+# If you add more/larger models later, consider Git LFS.
+!models/
+!models/*.pth
+!models/*.pt
+!models/*.json
+
